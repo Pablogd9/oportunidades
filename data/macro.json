@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:28:59Z",
+  "updated": "2026-11-29T14:55:42Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -37,7 +37,7 @@
     "interpretation": "Dólar algo fuerte (+4.8% 6M)"
   },
   "inr": {
-    "value": 92.99,
+    "value": 92.98,
     "ret_3m": -1.6,
     "trend": "stable",
     "interpretation": "Rupia estable (-1.6% 3M)"
