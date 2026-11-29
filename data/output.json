@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:26:39Z",
+  "updated": "2026-11-29T21:24:54Z",
   "total_analyzed": 23,
   "model_version": "11.0",
   "factor_weights": {
@@ -220,11 +220,11 @@
       "sector": "Bitcoin y Cripto",
       "signal": "yellow",
       "signal_text": "Atención — EMA200 semanal bajo. Vigilar.",
-      "dist_ema200": -3.9,
+      "dist_ema200": -4.3,
       "ema_type": "weekly",
-      "r3m": -26.1,
-      "r12m": -6.52,
-      "drawdown": -28.61,
+      "r3m": -26.42,
+      "r12m": -6.92,
+      "drawdown": -28.91,
       "sparkline": [
         75437.2109,
         75058.625,
@@ -285,7 +285,7 @@
         55147.0391,
         54699.9023,
         54192.8477,
-        54855.1719
+        54618.9883
       ],
       "spark_dates": [
         "2026-10-01",
@@ -7171,7 +7171,7 @@
     "dolar": "Dólar algo fuerte (+4.8% 6M)",
     "halving": "Halving hace 31M — fin de ciclo",
     "fred": true,
-    "updated": "2026-11-29T16:26:10Z",
+    "updated": "2026-11-29T21:24:28Z",
     "regime": {
       "regime": "neutral",
       "w_tech": {
