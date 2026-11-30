@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T21:24:28Z",
+  "updated": "2026-11-30T02:05:28Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -30,11 +30,11 @@
     "interpretation": "VIX 23.8 — volatilidad moderada"
   },
   "dxy": {
-    "value": 104.01,
-    "ret_6m": 4.8,
-    "score": 40,
-    "score_inverse": 60,
-    "interpretation": "Dólar algo fuerte (+4.8% 6M)"
+    "value": 104.23,
+    "ret_6m": 5.0,
+    "score": 25,
+    "score_inverse": 75,
+    "interpretation": "Dólar fuerte (+5.0% 6M) — presión a emergentes"
   },
   "inr": {
     "value": 92.98,
@@ -56,7 +56,7 @@
   },
   "bitcoin_halving": {
     "halving_date": "2024-04-19",
-    "months_since": 31.3,
+    "months_since": 31.4,
     "halving_score": 40,
     "description": "Halving hace 31M — fin de ciclo"
   },
