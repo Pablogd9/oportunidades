@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-01T09:28:36Z",
+  "updated": "2026-12-02T00:59:15Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
-    "dgs10": 4.94,
-    "dgs2": 4.69,
-    "yield_curve_spread": 0.25,
+    "dgs10": 4.93,
+    "dgs2": 4.74,
+    "yield_curve_spread": 0.19,
     "yield_curve_inverted": false,
     "score": 45,
     "interpretation": "Tipos elevados (3.88%) — presión moderada",
     "yield_curve_note": "Curva normal"
   },
   "credit_spread": {
-    "value": 3.68,
+    "value": 3.6,
     "trend": "down",
     "score": 75,
-    "interpretation": "Spread HY normal (3.7%) — condiciones sanas — tendencia a mejorar"
+    "interpretation": "Spread HY normal (3.6%) — condiciones sanas — tendencia a mejorar"
   },
   "consumer_confidence": {
     "value": 48.0,
@@ -24,23 +24,23 @@
     "interpretation": "Confianza consumidor muy baja (48) — recesión probable"
   },
   "vix": {
-    "value": 21.2,
+    "value": 19.3,
     "trend": "down",
-    "score": 50,
-    "interpretation": "VIX 21.2 — volatilidad moderada"
+    "score": 70,
+    "interpretation": "VIX 19.3 — mercado tranquilo"
   },
   "dxy": {
-    "value": 104.19,
-    "ret_6m": 4.7,
-    "score": 40,
-    "score_inverse": 60,
-    "interpretation": "Dólar algo fuerte (+4.7% 6M)"
+    "value": 104.75,
+    "ret_6m": 5.2,
+    "score": 25,
+    "score_inverse": 75,
+    "interpretation": "Dólar fuerte (+5.2% 6M) — presión a emergentes"
   },
   "inr": {
-    "value": 92.38,
-    "ret_3m": -2.2,
+    "value": 92.27,
+    "ret_3m": -2.4,
     "trend": "up",
-    "interpretation": "Rupia apreciándose (-2.2% 3M)"
+    "interpretation": "Rupia apreciándose (-2.4% 3M)"
   },
   "uranium_spot": {
     "value": null,
@@ -48,9 +48,9 @@
     "interpretation": "Sin datos"
   },
   "iwda": {
-    "price": 128.96,
-    "ret_6m": 5.14,
-    "ret_1m": -0.76,
+    "price": 128.65,
+    "ret_6m": 4.89,
+    "ret_1m": -1.0,
     "ema200": 123.02,
     "above_ema200": true
   },
@@ -61,7 +61,7 @@
     "description": "Halving hace 31M — fin de ciclo"
   },
   "composite_score": {
-    "score": 47.5,
-    "interpretation": "Entorno macro deteriorado"
+    "score": 52.5,
+    "interpretation": "Entorno macro neutro"
   }
 }
