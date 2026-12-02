@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:59:40Z",
+  "updated": "2026-12-02T04:50:58Z",
   "total_analyzed": 23,
   "model_version": "11.0",
   "factor_weights": {
@@ -220,11 +220,11 @@
       "sector": "Bitcoin y Cripto",
       "signal": "yellow",
       "signal_text": "Atención — EMA200 semanal bajo. Vigilar.",
-      "dist_ema200": -3.5,
+      "dist_ema200": -3.0,
       "ema_type": "weekly",
-      "r3m": -25.3,
-      "r12m": -9.29,
-      "drawdown": -28.31,
+      "r3m": -24.93,
+      "r12m": -8.83,
+      "drawdown": -27.95,
       "sparkline": [
         75298.5391,
         76833.4297,
@@ -285,7 +285,7 @@
         54192.8477,
         54843.7422,
         54705.5898,
-        55079.7305
+        55356.0
       ],
       "spark_dates": [
         "2026-10-03",
@@ -721,7 +721,7 @@
       "reasons_up": [
         "Lidera al mercado — pct 86",
         "Por encima EMA200 (+6.5%) — pct 99",
-        "Macro: Dólar fuerte (+5.2% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.3% 6M) — presión a emergentes"
       ],
       "reasons_down": []
     },
@@ -734,7 +734,7 @@
       "macro_profile": "growth_rates_sensitive",
       "aum_bn": 0.5,
       "universe": "primary",
-      "last": 64.0284,
+      "last": 64.028,
       "score_tech": 70.2,
       "score_macro": 45,
       "score_final": 64.0,
@@ -753,7 +753,7 @@
       "r1m": -8.02,
       "r3m": -1.13,
       "r6m": 33.25,
-      "r12m": 38.05,
+      "r12m": 38.04,
       "vol": 45.6,
       "drawdown": -11.73,
       "ann_ret": 38.0,
@@ -840,7 +840,7 @@
         61.785,
         62.327,
         63.87,
-        64.0284
+        64.028
       ],
       "spark_dates": [
         "2026-09-08",
@@ -1472,7 +1472,7 @@
         "Lidera al mercado — pct 98",
         "Por encima EMA200 (+9.3%) — pct 99",
         "Momentum 6M fuerte (+17.0%) — pct 89",
-        "Macro: Dólar fuerte (+5.2% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.3% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "En máximos históricos — entrada exigente",
@@ -1852,7 +1852,7 @@
       "reasons_up": [
         "Excelente entrada: -40% bajo máximos",
         "Breadth: Breadth moderadamente positivo (+2.5%)",
-        "Macro: Dólar fuerte (+5.2% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.3% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Va por detrás — pct 3",
@@ -3178,7 +3178,7 @@
       "reasons_up": [
         "Lidera al mercado — pct 86",
         "Por encima EMA200 (+6.5%) — pct 99",
-        "Macro: Dólar fuerte (+5.2% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.3% 6M) — presión a emergentes"
       ],
       "reasons_down": []
     },
@@ -3364,7 +3364,7 @@
       "reasons_up": [
         "Lidera al mercado — pct 83",
         "Por encima EMA200 (+6.2%) — pct 99",
-        "Macro: Dólar fuerte (+5.2% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.3% 6M) — presión a emergentes"
       ],
       "reasons_down": []
     },
@@ -3568,7 +3568,7 @@
       "macro_profile": "growth_rates_sensitive",
       "aum_bn": 0.5,
       "universe": "primary",
-      "last": 64.0284,
+      "last": 64.028,
       "score_tech": 70.2,
       "score_macro": 45,
       "score_final": 64.0,
@@ -3587,7 +3587,7 @@
       "r1m": -8.02,
       "r3m": -1.13,
       "r6m": 33.25,
-      "r12m": 38.05,
+      "r12m": 38.04,
       "vol": 45.6,
       "drawdown": -11.73,
       "ann_ret": 38.0,
@@ -3674,7 +3674,7 @@
         61.785,
         62.327,
         63.87,
-        64.0284
+        64.028
       ],
       "spark_dates": [
         "2026-09-08",
@@ -4693,7 +4693,7 @@
         "Lidera al mercado — pct 98",
         "Por encima EMA200 (+9.3%) — pct 99",
         "Momentum 6M fuerte (+17.0%) — pct 89",
-        "Macro: Dólar fuerte (+5.2% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.3% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "En máximos históricos — entrada exigente",
@@ -4887,7 +4887,7 @@
       "reasons_up": [
         "Lidera al mercado — pct 72",
         "Por encima EMA200 (+2.3%)",
-        "Macro: Dólar fuerte (+5.2% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.3% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Valoración: Cerca de maximos (-4.5%)",
@@ -5267,7 +5267,7 @@
       "reasons_up": [
         "Excelente entrada: -40% bajo máximos",
         "Breadth: Breadth moderadamente positivo (+2.5%)",
-        "Macro: Dólar fuerte (+5.2% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.3% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Va por detrás — pct 3",
@@ -5646,7 +5646,7 @@
       "reasons_up": [
         "Excelente entrada: -35% bajo máximos",
         "Breadth: Breadth moderadamente positivo (+2.5%)",
-        "Macro: Dólar fuerte (+5.2% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.3% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Va por detrás — pct 6",
@@ -7174,10 +7174,10 @@
   "macro_context": {
     "tipos": "Tipos elevados (3.88%) — presión moderada",
     "vix": "VIX 19.3 — mercado tranquilo",
-    "dolar": "Dólar fuerte (+5.2% 6M) — presión a emergentes",
+    "dolar": "Dólar fuerte (+5.3% 6M) — presión a emergentes",
     "halving": "Halving hace 31M — fin de ciclo",
     "fred": true,
-    "updated": "2026-12-02T00:59:15Z",
+    "updated": "2026-12-02T04:50:26Z",
     "regime": {
       "regime": "neutral",
       "w_tech": {
