@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:50:01Z",
+  "updated": "2026-12-06T15:05:14Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -37,10 +37,10 @@
     "interpretation": "Dólar algo fuerte (+4.8% 6M)"
   },
   "inr": {
-    "value": 92.98,
-    "ret_3m": -2.2,
+    "value": 92.96,
+    "ret_3m": -2.3,
     "trend": "up",
-    "interpretation": "Rupia apreciándose (-2.2% 3M)"
+    "interpretation": "Rupia apreciándose (-2.3% 3M)"
   },
   "uranium_spot": {
     "value": null,
