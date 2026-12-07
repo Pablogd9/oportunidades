@@ -1,164 +1,164 @@
 {
-  "updated": "2026-12-06T14:07:43Z",
+  "updated": "2026-12-07T16:35:34Z",
   "etfs": {
     "IGV": {
-      "last_updated": "2026-12-06T14:07:39Z",
-      "days": 6385,
+      "last_updated": "2026-12-07T16:35:32Z",
+      "days": 6386,
       "status": "updated"
     },
     "IBB": {
-      "last_updated": "2026-12-06T14:07:39Z",
-      "days": 6491,
+      "last_updated": "2026-12-07T16:35:32Z",
+      "days": 6492,
       "status": "updated"
     },
     "ITA": {
-      "last_updated": "2026-12-06T14:07:39Z",
-      "days": 5178,
+      "last_updated": "2026-12-07T16:35:32Z",
+      "days": 5179,
       "status": "updated"
     },
     "PHO": {
-      "last_updated": "2026-12-06T14:07:40Z",
-      "days": 5281,
+      "last_updated": "2026-12-07T16:35:32Z",
+      "days": 5282,
       "status": "updated"
     },
     "SMH": {
-      "last_updated": "2026-12-06T14:07:39Z",
-      "days": 6666,
+      "last_updated": "2026-12-07T16:35:32Z",
+      "days": 6667,
       "status": "updated"
     },
     "VHT": {
-      "last_updated": "2026-12-06T14:07:39Z",
-      "days": 5748,
+      "last_updated": "2026-12-07T16:35:32Z",
+      "days": 5749,
       "status": "updated"
     },
     "ICLN": {
-      "last_updated": "2026-12-06T14:07:40Z",
-      "days": 4640,
+      "last_updated": "2026-12-07T16:35:33Z",
+      "days": 4641,
       "status": "updated"
     },
     "XBI": {
-      "last_updated": "2026-12-06T14:07:40Z",
-      "days": 5240,
+      "last_updated": "2026-12-07T16:35:32Z",
+      "days": 5241,
       "status": "updated"
     },
     "COPX": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 4183,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 4184,
       "status": "updated"
     },
     "IHI": {
-      "last_updated": "2026-12-06T14:07:40Z",
-      "days": 5178,
+      "last_updated": "2026-12-07T16:35:33Z",
+      "days": 5179,
       "status": "updated"
     },
     "LIT": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 4117,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 4118,
       "status": "updated"
     },
     "GRID": {
-      "last_updated": "2026-12-06T14:07:40Z",
-      "days": 4285,
+      "last_updated": "2026-12-07T16:35:33Z",
+      "days": 4286,
       "status": "updated"
     },
     "ROBO": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 3299,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 3300,
       "status": "updated"
     },
     "INDA": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 3730,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 3731,
       "status": "updated"
     },
     "CIBR": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 2871,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 2872,
       "status": "updated"
     },
     "NLR": {
-      "last_updated": "2026-12-06T14:07:41Z",
-      "days": 4857,
+      "last_updated": "2026-12-07T16:35:33Z",
+      "days": 4858,
       "status": "updated"
     },
     "HACK": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 3032,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 3033,
       "status": "updated"
     },
     "PAVE": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 2450,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 2451,
       "status": "updated"
     },
     "XAR": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 3817,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 3818,
       "status": "updated"
     },
     "WTAI": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 979,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 980,
       "status": "updated"
     },
     "CGW": {
-      "last_updated": "2026-12-06T14:07:41Z",
-      "days": 4922,
+      "last_updated": "2026-12-07T16:35:33Z",
+      "days": 4923,
       "status": "updated"
     },
     "SEMI.AS": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 1359,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 1360,
       "status": "updated"
     },
     "NATO": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 538,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 539,
       "status": "updated"
     },
     "GNOM": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 1924,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 1925,
       "status": "updated"
     },
     "EMXC": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 2353,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 2354,
       "status": "updated"
     },
     "BUG": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 1780,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 1781,
       "status": "updated"
     },
     "FLIN": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 2217,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 2218,
       "status": "updated"
     },
     "QCLN": {
-      "last_updated": "2026-12-06T14:07:41Z",
-      "days": 4980,
+      "last_updated": "2026-12-07T16:35:33Z",
+      "days": 4981,
       "status": "updated"
     },
     "IWDA.AS": {
-      "last_updated": "2026-12-06T14:07:41Z",
-      "days": 4392,
+      "last_updated": "2026-12-07T16:35:33Z",
+      "days": 4393,
       "status": "updated"
     },
     "URNM": {
-      "last_updated": "2026-12-06T14:07:43Z",
-      "days": 1759,
+      "last_updated": "2026-12-07T16:35:34Z",
+      "days": 1760,
       "status": "updated"
     },
     "SPY": {
-      "last_updated": "2026-12-06T14:07:42Z",
-      "days": 8521,
+      "last_updated": "2026-12-07T16:35:33Z",
+      "days": 8522,
       "status": "updated"
     },
     "URA": {
-      "last_updated": "2026-12-06T14:07:41Z",
-      "days": 4043,
+      "last_updated": "2026-12-07T16:35:33Z",
+      "days": 4044,
       "status": "updated"
     }
   }
