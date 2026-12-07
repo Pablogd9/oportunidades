@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:58:10Z",
+  "updated": "2026-12-07T18:15:23Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -12,10 +12,10 @@
     "yield_curve_note": "Curva normal"
   },
   "credit_spread": {
-    "value": 3.48,
-    "trend": "down",
-    "score": 75,
-    "interpretation": "Spread HY normal (3.5%) — condiciones sanas — tendencia a mejorar"
+    "value": 3.55,
+    "trend": "up",
+    "score": 55,
+    "interpretation": "Spread HY normal (3.5%) — condiciones sanas — tendencia a empeorar"
   },
   "consumer_confidence": {
     "value": 48.0,
@@ -24,23 +24,23 @@
     "interpretation": "Confianza consumidor muy baja (48) — recesión probable"
   },
   "vix": {
-    "value": 21.7,
-    "trend": "neutral",
+    "value": 24.7,
+    "trend": "up",
     "score": 50,
-    "interpretation": "VIX 21.7 — volatilidad moderada"
+    "interpretation": "VIX 24.7 — volatilidad moderada"
   },
   "dxy": {
-    "value": 104.98,
-    "ret_6m": 5.1,
-    "score": 25,
-    "score_inverse": 75,
-    "interpretation": "Dólar fuerte (+5.1% 6M) — presión a emergentes"
+    "value": 104.63,
+    "ret_6m": 4.7,
+    "score": 40,
+    "score_inverse": 60,
+    "interpretation": "Dólar algo fuerte (+4.7% 6M)"
   },
   "inr": {
-    "value": 92.96,
-    "ret_3m": -2.3,
+    "value": 92.71,
+    "ret_3m": -2.5,
     "trend": "up",
-    "interpretation": "Rupia apreciándose (-2.3% 3M)"
+    "interpretation": "Rupia apreciándose (-2.5% 3M)"
   },
   "uranium_spot": {
     "value": null,
@@ -48,10 +48,10 @@
     "interpretation": "Sin datos"
   },
   "iwda": {
-    "price": 129.65,
-    "ret_6m": 5.57,
-    "ret_1m": 1.82,
-    "ema200": 123.35,
+    "price": 127.78,
+    "ret_6m": 2.85,
+    "ret_1m": -0.58,
+    "ema200": 123.43,
     "above_ema200": true
   },
   "bitcoin_halving": {
@@ -61,7 +61,7 @@
     "description": "Halving hace 32M — fin de ciclo"
   },
   "composite_score": {
-    "score": 47.5,
+    "score": 42.5,
     "interpretation": "Entorno macro deteriorado"
   }
 }
