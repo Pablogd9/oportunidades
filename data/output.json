@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:14:12Z",
+  "updated": "2026-12-09T04:57:42Z",
   "total_analyzed": 23,
   "model_version": "11.0",
   "factor_weights": {
@@ -220,11 +220,11 @@
       "sector": "Bitcoin y Cripto",
       "signal": "yellow",
       "signal_text": "Atención — EMA200 semanal bajo. Vigilar.",
-      "dist_ema200": -22.8,
+      "dist_ema200": -22.7,
       "ema_type": "weekly",
-      "r3m": -42.57,
-      "r12m": -25.93,
-      "drawdown": -43.17,
+      "r3m": -42.51,
+      "r12m": -25.86,
+      "drawdown": -43.11,
       "sparkline": [
         74008.9453,
         74683.5859,
@@ -285,7 +285,7 @@
         39728.8086,
         42886.1367,
         43602.3906,
-        43666.6719
+        43709.1406
       ],
       "spark_dates": [
         "2026-10-10",
@@ -733,7 +733,7 @@
       "macro_profile": "growth_rates_sensitive",
       "aum_bn": 0.5,
       "universe": "primary",
-      "last": 64.4308,
+      "last": 64.431,
       "score_tech": 68.7,
       "score_macro": 45,
       "score_final": 62.7,
@@ -839,7 +839,7 @@
         65.65,
         65.48,
         64.68,
-        64.4308
+        64.431
       ],
       "spark_dates": [
         "2026-09-15",
@@ -3385,7 +3385,7 @@
       "macro_profile": "growth_rates_sensitive",
       "aum_bn": 0.5,
       "universe": "primary",
-      "last": 64.4308,
+      "last": 64.431,
       "score_tech": 68.7,
       "score_macro": 45,
       "score_final": 62.7,
@@ -3491,7 +3491,7 @@
         65.65,
         65.48,
         64.68,
-        64.4308
+        64.431
       ],
       "spark_dates": [
         "2026-09-15",
@@ -7185,10 +7185,10 @@
   "macro_context": {
     "tipos": "Tipos elevados (3.88%) — presión moderada",
     "vix": "VIX 21.8 — volatilidad moderada",
-    "dolar": "Dólar algo fuerte (+4.8% 6M)",
+    "dolar": "Dólar algo fuerte (+4.9% 6M)",
     "halving": "Halving hace 32M — fin de ciclo",
     "fred": true,
-    "updated": "2026-12-09T00:13:47Z",
+    "updated": "2026-12-09T04:57:20Z",
     "regime": {
       "regime": "neutral",
       "w_tech": {
