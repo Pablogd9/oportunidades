@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09T19:52:12Z",
+  "updated": "2026-12-09T22:40:04Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
     "dgs10": 5.01,
-    "dgs2": 4.79,
-    "yield_curve_spread": 0.22,
+    "dgs2": 4.83,
+    "yield_curve_spread": 0.18,
     "yield_curve_inverted": false,
     "score": 45,
     "interpretation": "Tipos elevados (3.88%) — presión moderada",
@@ -24,17 +24,17 @@
     "interpretation": "Confianza consumidor muy baja (48) — recesión probable"
   },
   "vix": {
-    "value": 22.6,
+    "value": 20.7,
     "trend": "up",
     "score": 50,
-    "interpretation": "VIX 22.6 — volatilidad moderada"
+    "interpretation": "VIX 20.7 — volatilidad moderada"
   },
   "dxy": {
-    "value": 104.91,
-    "ret_6m": 5.1,
-    "score": 25,
-    "score_inverse": 75,
-    "interpretation": "Dólar fuerte (+5.1% 6M) — presión a emergentes"
+    "value": 104.58,
+    "ret_6m": 4.7,
+    "score": 40,
+    "score_inverse": 60,
+    "interpretation": "Dólar algo fuerte (+4.7% 6M)"
   },
   "inr": {
     "value": 92.43,
