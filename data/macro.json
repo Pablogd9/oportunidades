@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-11T10:29:58Z",
+  "updated": "2026-12-11T22:46:02Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
-    "dgs10": 4.92,
+    "dgs10": 4.93,
     "dgs2": 4.78,
-    "yield_curve_spread": 0.14,
+    "yield_curve_spread": 0.15,
     "yield_curve_inverted": false,
     "score": 45,
     "interpretation": "Tipos elevados (3.88%) — presión moderada",
     "yield_curve_note": "Curva normal"
   },
   "credit_spread": {
-    "value": 3.65,
-    "trend": "neutral",
-    "score": 65,
-    "interpretation": "Spread HY normal (3.6%) — condiciones sanas"
+    "value": 3.76,
+    "trend": "up",
+    "score": 55,
+    "interpretation": "Spread HY normal (3.8%) — condiciones sanas — tendencia a empeorar"
   },
   "consumer_confidence": {
     "value": 48.0,
@@ -24,23 +24,23 @@
     "interpretation": "Confianza consumidor muy baja (48) — recesión probable"
   },
   "vix": {
-    "value": 26.5,
-    "trend": "up",
-    "score": 30,
-    "interpretation": "VIX 26.5 — miedo elevado (bear market)"
+    "value": 23.2,
+    "trend": "neutral",
+    "score": 50,
+    "interpretation": "VIX 23.2 — volatilidad moderada"
   },
   "dxy": {
-    "value": 105.06,
-    "ret_6m": 5.5,
+    "value": 105.49,
+    "ret_6m": 5.9,
     "score": 25,
     "score_inverse": 75,
-    "interpretation": "Dólar fuerte (+5.5% 6M) — presión a emergentes"
+    "interpretation": "Dólar fuerte (+5.9% 6M) — presión a emergentes"
   },
   "inr": {
-    "value": 92.42,
-    "ret_3m": -3.7,
+    "value": 92.32,
+    "ret_3m": -3.8,
     "trend": "up",
-    "interpretation": "Rupia apreciándose (-3.7% 3M)"
+    "interpretation": "Rupia apreciándose (-3.8% 3M)"
   },
   "uranium_spot": {
     "value": null,
@@ -48,10 +48,10 @@
     "interpretation": "Sin datos"
   },
   "iwda": {
-    "price": 124.71,
-    "ret_6m": -0.09,
-    "ret_1m": -4.43,
-    "ema200": 123.69,
+    "price": 126.68,
+    "ret_6m": 1.49,
+    "ret_1m": -2.92,
+    "ema200": 123.7,
     "above_ema200": true
   },
   "bitcoin_halving": {
@@ -61,7 +61,7 @@
     "description": "Halving hace 32M — fin de ciclo"
   },
   "composite_score": {
-    "score": 40.0,
+    "score": 42.5,
     "interpretation": "Entorno macro deteriorado"
   }
 }
