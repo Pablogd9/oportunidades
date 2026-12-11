@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:52:19Z",
+  "updated": "2026-12-11T00:29:53Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -38,9 +38,9 @@
   },
   "inr": {
     "value": 92.66,
-    "ret_3m": -3.3,
+    "ret_3m": -3.5,
     "trend": "up",
-    "interpretation": "Rupia apreciándose (-3.3% 3M)"
+    "interpretation": "Rupia apreciándose (-3.5% 3M)"
   },
   "uranium_spot": {
     "value": null,
@@ -48,10 +48,10 @@
     "interpretation": "Sin datos"
   },
   "iwda": {
-    "price": 127.03,
-    "ret_6m": 1.93,
-    "ret_1m": -3.47,
-    "ema200": 123.63,
+    "price": 128.37,
+    "ret_6m": 3.35,
+    "ret_1m": -1.97,
+    "ema200": 123.57,
     "above_ema200": true
   },
   "bitcoin_halving": {
