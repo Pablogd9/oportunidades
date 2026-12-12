@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:42:39Z",
+  "updated": "2026-12-12T06:40:01Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -30,17 +30,17 @@
     "interpretation": "VIX 23.2 — volatilidad moderada"
   },
   "dxy": {
-    "value": 105.49,
+    "value": 105.51,
     "ret_6m": 5.9,
     "score": 25,
     "score_inverse": 75,
     "interpretation": "Dólar fuerte (+5.9% 6M) — presión a emergentes"
   },
   "inr": {
-    "value": 92.75,
-    "ret_3m": -3.4,
+    "value": 92.42,
+    "ret_3m": -3.9,
     "trend": "up",
-    "interpretation": "Rupia apreciándose (-3.4% 3M)"
+    "interpretation": "Rupia apreciándose (-3.9% 3M)"
   },
   "uranium_spot": {
     "value": null,
