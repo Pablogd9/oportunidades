@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:40:01Z",
+  "updated": "2026-12-12T10:40:27Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -48,10 +48,10 @@
     "interpretation": "Sin datos"
   },
   "iwda": {
-    "price": 127.03,
-    "ret_6m": 1.93,
-    "ret_1m": -3.47,
-    "ema200": 123.63,
+    "price": 126.68,
+    "ret_6m": 1.49,
+    "ret_1m": -2.92,
+    "ema200": 123.7,
     "above_ema200": true
   },
   "bitcoin_halving": {
