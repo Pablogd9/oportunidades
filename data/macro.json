@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:47:53Z",
+  "updated": "2026-12-13T22:59:30Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -30,11 +30,11 @@
     "interpretation": "VIX 23.2 — volatilidad moderada"
   },
   "dxy": {
-    "value": 105.51,
-    "ret_6m": 5.9,
+    "value": 105.49,
+    "ret_6m": 6.0,
     "score": 25,
     "score_inverse": 75,
-    "interpretation": "Dólar fuerte (+5.9% 6M) — presión a emergentes"
+    "interpretation": "Dólar fuerte (+6.0% 6M) — presión a emergentes"
   },
   "inr": {
     "value": 92.32,

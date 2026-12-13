@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:48:14Z",
+  "updated": "2026-12-13T22:59:51Z",
   "total_analyzed": 23,
   "model_version": "11.0",
   "factor_weights": {
@@ -220,11 +220,11 @@
       "sector": "Bitcoin y Cripto",
       "signal": "yellow",
       "signal_text": "Atención — EMA200 semanal bajo. Vigilar.",
-      "dist_ema200": -21.2,
+      "dist_ema200": -21.4,
       "ema_type": "weekly",
-      "r3m": -40.43,
-      "r12m": -25.76,
-      "drawdown": -42.09,
+      "r3m": -40.63,
+      "r12m": -26.02,
+      "drawdown": -42.29,
       "sparkline": [
         73258.1875,
         72516.9766,
@@ -285,7 +285,7 @@
         43558.9805,
         43503.6016,
         44149.5781,
-        44492.6914
+        44340.8789
       ],
       "spark_dates": [
         "2026-10-15",
@@ -721,7 +721,7 @@
       "reasons_up": [
         "Lidera al mercado — pct 91",
         "Por encima EMA200 (+6.7%) — pct 99",
-        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+6.0% 6M) — presión a emergentes"
       ],
       "reasons_down": []
     },
@@ -1480,7 +1480,7 @@
         "Lidera al mercado — pct 71",
         "Por encima EMA200 (+0.3%)",
         "Cerca de máximos (-6%)",
-        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+6.0% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Breadth: Breadth muy negativo — concentrado (-8.1%)"
@@ -1857,7 +1857,7 @@
       "reasons_up": [
         "Excelente entrada: -39% bajo máximos",
         "Breadth: Breadth moderadamente positivo (+2.2%)",
-        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+6.0% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Va por detrás — pct 16",
@@ -3183,7 +3183,7 @@
       "reasons_up": [
         "Lidera al mercado — pct 91",
         "Por encima EMA200 (+6.7%) — pct 99",
-        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+6.0% 6M) — presión a emergentes"
       ],
       "reasons_down": []
     },
@@ -3369,7 +3369,7 @@
       "reasons_up": [
         "Lidera al mercado — pct 91",
         "Por encima EMA200 (+6.5%) — pct 99",
-        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+6.0% 6M) — presión a emergentes"
       ],
       "reasons_down": []
     },
@@ -4505,7 +4505,7 @@
         "Lidera al mercado — pct 71",
         "Por encima EMA200 (+0.3%)",
         "Cerca de máximos (-6%)",
-        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+6.0% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Breadth: Breadth muy negativo — concentrado (-8.1%)"
@@ -4697,7 +4697,7 @@
         "Lidera al mercado — pct 97",
         "Por encima EMA200 (+5.9%) — pct 90",
         "Momentum 6M fuerte (+13.3%) — pct 82",
-        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+6.0% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Valoración: Cerca de maximos (-3.8%)",
@@ -5263,7 +5263,7 @@
       "reasons_up": [
         "Excelente entrada: -39% bajo máximos",
         "Breadth: Breadth moderadamente positivo (+2.2%)",
-        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+6.0% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Va por detrás — pct 16",
@@ -5643,7 +5643,7 @@
       "reasons_up": [
         "Excelente entrada: -43% bajo máximos",
         "Breadth: Breadth moderadamente positivo (+2.2%)",
-        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+6.0% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Va por detrás — pct 6",
@@ -7169,10 +7169,10 @@
   "macro_context": {
     "tipos": "Tipos elevados (3.88%) — presión moderada",
     "vix": "VIX 23.2 — volatilidad moderada",
-    "dolar": "Dólar fuerte (+5.9% 6M) — presión a emergentes",
+    "dolar": "Dólar fuerte (+6.0% 6M) — presión a emergentes",
     "halving": "Halving hace 32M — fin de ciclo",
     "fred": true,
-    "updated": "2026-12-13T20:47:53Z",
+    "updated": "2026-12-13T22:59:30Z",
     "regime": {
       "regime": "neutral",
       "w_tech": {
