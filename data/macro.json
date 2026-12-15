@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:56:46Z",
+  "updated": "2026-12-15T10:55:56Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -24,17 +24,17 @@
     "interpretation": "Confianza consumidor muy baja (48) — recesión probable"
   },
   "vix": {
-    "value": 24.6,
+    "value": 24.1,
     "trend": "up",
     "score": 50,
-    "interpretation": "VIX 24.6 — volatilidad moderada"
+    "interpretation": "VIX 24.1 — volatilidad moderada"
   },
   "dxy": {
-    "value": 105.96,
-    "ret_6m": 5.9,
+    "value": 105.94,
+    "ret_6m": 5.8,
     "score": 25,
     "score_inverse": 75,
-    "interpretation": "Dólar fuerte (+5.9% 6M) — presión a emergentes"
+    "interpretation": "Dólar fuerte (+5.8% 6M) — presión a emergentes"
   },
   "inr": {
     "value": 91.99,
@@ -48,10 +48,10 @@
     "interpretation": "Sin datos"
   },
   "iwda": {
-    "price": 126.68,
-    "ret_6m": 1.49,
-    "ret_1m": -2.92,
-    "ema200": 123.7,
+    "price": 125.29,
+    "ret_6m": 1.05,
+    "ret_1m": -1.49,
+    "ema200": 123.82,
     "above_ema200": true
   },
   "bitcoin_halving": {
