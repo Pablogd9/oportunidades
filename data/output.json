@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:50:38Z",
+  "updated": "2026-12-16T03:03:46Z",
   "total_analyzed": 23,
   "model_version": "11.0",
   "factor_weights": {
@@ -225,11 +225,11 @@
       "sector": "Bitcoin y Cripto",
       "signal": "yellow",
       "signal_text": "Atención — EMA200 semanal bajo. Vigilar.",
-      "dist_ema200": -26.5,
+      "dist_ema200": -26.0,
       "ema_type": "weekly",
-      "r3m": -44.26,
-      "r12m": -32.83,
-      "drawdown": -46.18,
+      "r3m": -43.87,
+      "r12m": -32.36,
+      "drawdown": -45.81,
       "sparkline": [
         72413.2031,
         73057.1797,
@@ -290,7 +290,7 @@
         44149.5781,
         44122.8125,
         42536.4922,
-        41348.3594
+        41638.6406
       ],
       "spark_dates": [
         "2026-10-17",
@@ -918,7 +918,7 @@
       "reasons_up": [
         "Lidera al mercado — pct 88",
         "Por encima EMA200 (+6.6%) — pct 99",
-        "Macro: Dólar fuerte (+5.7% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
       ],
       "reasons_down": []
     },
@@ -1485,7 +1485,7 @@
         "Lidera al mercado — pct 95",
         "Por encima EMA200 (+4.8%) — pct 84",
         "Momentum 6M fuerte (+11.7%) — pct 80",
-        "Macro: Dólar fuerte (+5.7% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Valoración: Cerca de maximos (-4.8%)",
@@ -2245,7 +2245,7 @@
       ],
       "reasons_up": [
         "Excelente entrada: -39% bajo máximos",
-        "Macro: Dólar fuerte (+5.7% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Va por detrás — pct 16",
@@ -3572,7 +3572,7 @@
       "reasons_up": [
         "Lidera al mercado — pct 88",
         "Por encima EMA200 (+6.6%) — pct 99",
-        "Macro: Dólar fuerte (+5.7% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
       ],
       "reasons_down": []
     },
@@ -3758,7 +3758,7 @@
       "reasons_up": [
         "Lidera al mercado — pct 87",
         "Por encima EMA200 (+6.2%) — pct 99",
-        "Macro: Dólar fuerte (+5.7% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
       ],
       "reasons_down": []
     },
@@ -4517,7 +4517,7 @@
         "Lidera al mercado — pct 95",
         "Por encima EMA200 (+4.8%) — pct 84",
         "Momentum 6M fuerte (+11.7%) — pct 80",
-        "Macro: Dólar fuerte (+5.7% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Valoración: Cerca de maximos (-4.8%)",
@@ -4711,7 +4711,7 @@
         "Lidera al mercado — pct 71",
         "Por encima EMA200 (+0.3%)",
         "Cerca de máximos (-6%)",
-        "Macro: Dólar fuerte (+5.7% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Valoración: Mom3M acelerado",
@@ -5845,7 +5845,7 @@
       ],
       "reasons_up": [
         "Excelente entrada: -39% bajo máximos",
-        "Macro: Dólar fuerte (+5.7% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Va por detrás — pct 16",
@@ -6035,7 +6035,7 @@
       ],
       "reasons_up": [
         "Excelente entrada: -43% bajo máximos",
-        "Macro: Dólar fuerte (+5.7% 6M) — presión a emergentes"
+        "Macro: Dólar fuerte (+5.9% 6M) — presión a emergentes"
       ],
       "reasons_down": [
         "Va por detrás — pct 4",
@@ -7183,10 +7183,10 @@
   "macro_context": {
     "tipos": "Tipos elevados (3.88%) — presión moderada",
     "vix": "VIX 25.4 — miedo elevado (bear market)",
-    "dolar": "Dólar fuerte (+5.7% 6M) — presión a emergentes",
+    "dolar": "Dólar fuerte (+5.9% 6M) — presión a emergentes",
     "halving": "Halving hace 32M — fin de ciclo",
     "fred": true,
-    "updated": "2026-12-16T01:50:15Z",
+    "updated": "2026-12-16T03:03:12Z",
     "regime": {
       "regime": "bear",
       "w_tech": {
