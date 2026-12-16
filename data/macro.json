@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T18:12:31Z",
+  "updated": "2026-12-16T21:52:16Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
-    "dgs10": 4.86,
-    "dgs2": 4.72,
-    "yield_curve_spread": 0.14,
+    "dgs10": 4.84,
+    "dgs2": 4.67,
+    "yield_curve_spread": 0.17,
     "yield_curve_inverted": false,
     "score": 45,
     "interpretation": "Tipos elevados (3.88%) — presión moderada",
@@ -24,20 +24,20 @@
     "interpretation": "Confianza consumidor muy baja (48) — recesión probable"
   },
   "vix": {
-    "value": 24.0,
+    "value": 23.8,
     "trend": "down",
     "score": 50,
-    "interpretation": "VIX 24.0 — volatilidad moderada"
+    "interpretation": "VIX 23.8 — volatilidad moderada"
   },
   "dxy": {
-    "value": 106.64,
+    "value": 106.57,
     "ret_6m": 5.7,
     "score": 25,
     "score_inverse": 75,
     "interpretation": "Dólar fuerte (+5.7% 6M) — presión a emergentes"
   },
   "inr": {
-    "value": 92.08,
+    "value": 92.09,
     "ret_3m": -4.1,
     "trend": "up",
     "interpretation": "Rupia apreciándose (-4.1% 3M)"
