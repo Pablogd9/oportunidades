@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:43:02Z",
+  "updated": "2026-12-16T09:16:18Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -24,23 +24,23 @@
     "interpretation": "Confianza consumidor muy baja (48) — recesión probable"
   },
   "vix": {
-    "value": 24.6,
+    "value": 24.4,
     "trend": "up",
     "score": 50,
-    "interpretation": "VIX 24.6 — volatilidad moderada"
+    "interpretation": "VIX 24.4 — volatilidad moderada"
   },
   "dxy": {
-    "value": 106.05,
-    "ret_6m": 6.0,
+    "value": 106.29,
+    "ret_6m": 6.2,
     "score": 25,
     "score_inverse": 75,
-    "interpretation": "Dólar fuerte (+6.0% 6M) — presión a emergentes"
+    "interpretation": "Dólar fuerte (+6.2% 6M) — presión a emergentes"
   },
   "inr": {
-    "value": 92.0,
-    "ret_3m": -4.2,
+    "value": 92.13,
+    "ret_3m": -4.0,
     "trend": "up",
-    "interpretation": "Rupia apreciándose (-4.2% 3M)"
+    "interpretation": "Rupia apreciándose (-4.0% 3M)"
   },
   "uranium_spot": {
     "value": null,
@@ -48,10 +48,10 @@
     "interpretation": "Sin datos"
   },
   "iwda": {
-    "price": 126.28,
-    "ret_6m": 1.0,
-    "ret_1m": -2.85,
-    "ema200": 123.76,
+    "price": 124.34,
+    "ret_6m": 0.28,
+    "ret_1m": -2.24,
+    "ema200": 123.82,
     "above_ema200": true
   },
   "bitcoin_halving": {
