@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T03:03:12Z",
+  "updated": "2026-12-16T06:43:02Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -24,20 +24,20 @@
     "interpretation": "Confianza consumidor muy baja (48) — recesión probable"
   },
   "vix": {
-    "value": 25.4,
+    "value": 24.6,
     "trend": "up",
-    "score": 30,
-    "interpretation": "VIX 25.4 — miedo elevado (bear market)"
+    "score": 50,
+    "interpretation": "VIX 24.6 — volatilidad moderada"
   },
   "dxy": {
-    "value": 105.96,
-    "ret_6m": 5.9,
+    "value": 106.05,
+    "ret_6m": 6.0,
     "score": 25,
     "score_inverse": 75,
-    "interpretation": "Dólar fuerte (+5.9% 6M) — presión a emergentes"
+    "interpretation": "Dólar fuerte (+6.0% 6M) — presión a emergentes"
   },
   "inr": {
-    "value": 91.98,
+    "value": 92.0,
     "ret_3m": -4.2,
     "trend": "up",
     "interpretation": "Rupia apreciándose (-4.2% 3M)"
@@ -61,7 +61,7 @@
     "description": "Halving hace 32M — fin de ciclo"
   },
   "composite_score": {
-    "score": 37.5,
+    "score": 42.5,
     "interpretation": "Entorno macro deteriorado"
   }
 }
