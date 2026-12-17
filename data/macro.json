@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T18:33:04Z",
+  "updated": "2026-12-17T23:45:31Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
-    "dgs10": 4.84,
-    "dgs2": 4.67,
-    "yield_curve_spread": 0.17,
+    "dgs10": 4.9,
+    "dgs2": 4.71,
+    "yield_curve_spread": 0.19,
     "yield_curve_inverted": false,
     "score": 45,
     "interpretation": "Tipos elevados (3.88%) — presión moderada",
@@ -24,17 +24,17 @@
     "interpretation": "Confianza consumidor muy baja (48) — recesión probable"
   },
   "vix": {
-    "value": 20.5,
+    "value": 20.4,
     "trend": "down",
     "score": 50,
-    "interpretation": "VIX 20.5 — volatilidad moderada"
+    "interpretation": "VIX 20.4 — volatilidad moderada"
   },
   "dxy": {
-    "value": 106.16,
-    "ret_6m": 5.1,
-    "score": 25,
-    "score_inverse": 75,
-    "interpretation": "Dólar fuerte (+5.1% 6M) — presión a emergentes"
+    "value": 106.03,
+    "ret_6m": 5.0,
+    "score": 40,
+    "score_inverse": 60,
+    "interpretation": "Dólar algo fuerte (+5.0% 6M)"
   },
   "inr": {
     "value": 92.28,
@@ -48,10 +48,10 @@
     "interpretation": "Sin datos"
   },
   "iwda": {
-    "price": 127.72,
-    "ret_6m": 2.93,
-    "ret_1m": 0.78,
-    "ema200": 123.95,
+    "price": 124.04,
+    "ret_6m": -0.56,
+    "ret_1m": -2.41,
+    "ema200": 123.87,
     "above_ema200": true
   },
   "bitcoin_halving": {
