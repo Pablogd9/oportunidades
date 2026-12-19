@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:48:45Z",
+  "updated": "2026-12-19T11:24:32Z",
   "total_analyzed": 23,
   "model_version": "11.0",
   "factor_weights": {
@@ -220,13 +220,12 @@
       "sector": "Bitcoin y Cripto",
       "signal": "yellow",
       "signal_text": "Atención — EMA200 semanal bajo. Vigilar.",
-      "dist_ema200": -23.8,
+      "dist_ema200": -21.4,
       "ema_type": "weekly",
-      "r3m": -40.85,
-      "r12m": -31.05,
-      "drawdown": -44.17,
+      "r3m": -38.89,
+      "r12m": -28.97,
+      "drawdown": -42.41,
       "sparkline": [
-        73881.9375,
         74783.6719,
         72462.7969,
         72376.3906,
@@ -285,10 +284,10 @@
         41111.4492,
         41220.6914,
         41725.6719,
-        42894.75
+        42818.9805,
+        44251.0
       ],
       "spark_dates": [
-        "2026-10-20",
         "2026-10-21",
         "2026-10-22",
         "2026-10-23",
@@ -347,7 +346,8 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ]
     }
   ],
@@ -1305,7 +1305,7 @@
       "macro_profile": "water_scarcity",
       "aum_bn": 2.1,
       "universe": "primary",
-      "last": 75.1994,
+      "last": 75.2,
       "score_tech": 81.6,
       "score_macro": 63.5,
       "score_final": 50.4,
@@ -1414,7 +1414,7 @@
         73.58,
         74.2,
         74.79,
-        75.1994
+        75.2
       ],
       "spark_dates": [
         "2026-09-25",
@@ -4339,7 +4339,7 @@
       "macro_profile": "water_scarcity",
       "aum_bn": 2.1,
       "universe": "primary",
-      "last": 75.1994,
+      "last": 75.2,
       "score_tech": 81.6,
       "score_macro": 63.5,
       "score_final": 50.4,
@@ -4448,7 +4448,7 @@
         73.58,
         74.2,
         74.79,
-        75.1994
+        75.2
       ],
       "spark_dates": [
         "2026-09-25",
@@ -7173,10 +7173,10 @@
   "macro_context": {
     "tipos": "Tipos elevados (3.88%) — presión moderada",
     "vix": "VIX 17.4 — mercado tranquilo",
-    "dolar": "Dólar algo fuerte (+5.0% 6M)",
+    "dolar": "Dólar algo fuerte (+4.8% 6M)",
     "halving": "Halving hace 32M — fin de ciclo",
     "fred": true,
-    "updated": "2026-12-18T23:48:22Z",
+    "updated": "2026-12-19T11:23:58Z",
     "regime": {
       "regime": "neutral",
       "w_tech": {
