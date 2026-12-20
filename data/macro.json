@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:52:45Z",
+  "updated": "2026-12-20T23:45:20Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -30,11 +30,11 @@
     "interpretation": "VIX 17.4 — mercado tranquilo"
   },
   "dxy": {
-    "value": 106.29,
-    "ret_6m": 4.8,
+    "value": 106.38,
+    "ret_6m": 4.7,
     "score": 40,
     "score_inverse": 60,
-    "interpretation": "Dólar algo fuerte (+4.8% 6M)"
+    "interpretation": "Dólar algo fuerte (+4.7% 6M)"
   },
   "inr": {
     "value": 92.29,
