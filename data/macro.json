@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:02:16Z",
+  "updated": "2026-12-21T17:02:33Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -12,10 +12,10 @@
     "yield_curve_note": "Curva normal"
   },
   "credit_spread": {
-    "value": 3.71,
+    "value": 3.65,
     "trend": "down",
     "score": 75,
-    "interpretation": "Spread HY normal (3.7%) — condiciones sanas — tendencia a mejorar"
+    "interpretation": "Spread HY normal (3.6%) — condiciones sanas — tendencia a mejorar"
   },
   "consumer_confidence": {
     "value": 51.5,
@@ -24,13 +24,13 @@
     "interpretation": "Confianza consumidor muy baja (52) — recesión probable"
   },
   "vix": {
-    "value": 17.4,
+    "value": 17.7,
     "trend": "down",
     "score": 70,
-    "interpretation": "VIX 17.4 — mercado tranquilo"
+    "interpretation": "VIX 17.7 — mercado tranquilo"
   },
   "dxy": {
-    "value": 106.15,
+    "value": 106.21,
     "ret_6m": 4.5,
     "score": 40,
     "score_inverse": 60,
@@ -48,9 +48,9 @@
     "interpretation": "Sin datos"
   },
   "iwda": {
-    "price": 130.76,
-    "ret_6m": 5.68,
-    "ret_1m": 6.56,
+    "price": 130.59,
+    "ret_6m": 5.54,
+    "ret_1m": 6.42,
     "ema200": 124.04,
     "above_ema200": true
   },
