@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:59:37Z",
+  "updated": "2026-12-23T15:02:31Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -24,20 +24,20 @@
     "interpretation": "Confianza consumidor muy baja (52) — recesión probable"
   },
   "vix": {
-    "value": 17.2,
+    "value": 16.8,
     "trend": "down",
     "score": 70,
-    "interpretation": "VIX 17.2 — mercado tranquilo"
+    "interpretation": "VIX 16.8 — mercado tranquilo"
   },
   "dxy": {
-    "value": 106.31,
-    "ret_6m": 4.8,
+    "value": 106.46,
+    "ret_6m": 5.0,
     "score": 40,
     "score_inverse": 60,
-    "interpretation": "Dólar algo fuerte (+4.8% 6M)"
+    "interpretation": "Dólar algo fuerte (+5.0% 6M)"
   },
   "inr": {
-    "value": 92.85,
+    "value": 92.83,
     "ret_3m": -3.1,
     "trend": "up",
     "interpretation": "Rupia apreciándose (-3.1% 3M)"
@@ -48,9 +48,9 @@
     "interpretation": "Sin datos"
   },
   "iwda": {
-    "price": 131.2,
-    "ret_6m": 5.92,
-    "ret_1m": 3.5,
+    "price": 131.58,
+    "ret_6m": 6.22,
+    "ret_1m": 3.8,
     "ema200": 124.13,
     "above_ema200": true
   },
