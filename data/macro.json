@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:59:44Z",
+  "updated": "2026-12-24T19:37:21Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -12,10 +12,10 @@
     "yield_curve_note": "Curva normal"
   },
   "credit_spread": {
-    "value": 3.58,
+    "value": 3.55,
     "trend": "neutral",
     "score": 65,
-    "interpretation": "Spread HY normal (3.6%) — condiciones sanas"
+    "interpretation": "Spread HY normal (3.5%) — condiciones sanas"
   },
   "consumer_confidence": {
     "value": 51.5,
@@ -24,13 +24,13 @@
     "interpretation": "Confianza consumidor muy baja (52) — recesión probable"
   },
   "vix": {
-    "value": 15.2,
+    "value": 14.8,
     "trend": "down",
-    "score": 70,
-    "interpretation": "VIX 15.2 — mercado tranquilo"
+    "score": 85,
+    "interpretation": "VIX 14.8 — complacencia (cautela)"
   },
   "dxy": {
-    "value": 106.1,
+    "value": 106.06,
     "ret_6m": 4.9,
     "score": 40,
     "score_inverse": 60,
@@ -61,7 +61,7 @@
     "description": "Halving hace 32M — fin de ciclo"
   },
   "composite_score": {
-    "score": 50.0,
-    "interpretation": "Entorno macro deteriorado"
+    "score": 53.8,
+    "interpretation": "Entorno macro neutro"
   }
 }
