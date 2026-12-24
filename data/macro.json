@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:07:10Z",
+  "updated": "2026-12-24T14:59:44Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -24,23 +24,23 @@
     "interpretation": "Confianza consumidor muy baja (52) — recesión probable"
   },
   "vix": {
-    "value": 15.6,
+    "value": 15.2,
     "trend": "down",
     "score": 70,
-    "interpretation": "VIX 15.6 — mercado tranquilo"
+    "interpretation": "VIX 15.2 — mercado tranquilo"
   },
   "dxy": {
-    "value": 106.23,
-    "ret_6m": 5.1,
-    "score": 25,
-    "score_inverse": 75,
-    "interpretation": "Dólar fuerte (+5.1% 6M) — presión a emergentes"
+    "value": 106.1,
+    "ret_6m": 4.9,
+    "score": 40,
+    "score_inverse": 60,
+    "interpretation": "Dólar algo fuerte (+4.9% 6M)"
   },
   "inr": {
-    "value": 92.92,
-    "ret_3m": -3.2,
+    "value": 92.83,
+    "ret_3m": -3.3,
     "trend": "up",
-    "interpretation": "Rupia apreciándose (-3.2% 3M)"
+    "interpretation": "Rupia apreciándose (-3.3% 3M)"
   },
   "uranium_spot": {
     "value": null,
