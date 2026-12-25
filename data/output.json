@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:00:16Z",
+  "updated": "2026-12-25T19:24:32Z",
   "total_analyzed": 23,
   "model_version": "11.0",
   "factor_weights": {
@@ -222,9 +222,9 @@
       "signal_text": "Atención — EMA200 semanal bajo. Vigilar.",
       "dist_ema200": -17.6,
       "ema_type": "weekly",
-      "r3m": -36.08,
-      "r12m": -29.39,
-      "drawdown": -39.79,
+      "r3m": -36.11,
+      "r12m": -29.42,
+      "drawdown": -39.82,
       "sparkline": [
         72623.5625,
         72849.0,
@@ -285,7 +285,7 @@
         44833.6406,
         44034.9023,
         45925.9727,
-        46262.9805
+        46239.1289
       ],
       "spark_dates": [
         "2026-10-27",
@@ -7182,7 +7182,7 @@
     "dolar": "Dólar algo fuerte (+4.9% 6M)",
     "halving": "Halving hace 32M — fin de ciclo",
     "fred": true,
-    "updated": "2026-12-25T14:59:56Z",
+    "updated": "2026-12-25T19:23:58Z",
     "regime": {
       "regime": "neutral",
       "w_tech": {
