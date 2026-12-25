@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:31:59Z",
+  "updated": "2026-12-25T12:57:42Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -37,10 +37,10 @@
     "interpretation": "Dólar algo fuerte (+4.9% 6M)"
   },
   "inr": {
-    "value": 92.83,
-    "ret_3m": -3.4,
+    "value": 92.93,
+    "ret_3m": -3.2,
     "trend": "up",
-    "interpretation": "Rupia apreciándose (-3.4% 3M)"
+    "interpretation": "Rupia apreciándose (-3.2% 3M)"
   },
   "uranium_spot": {
     "value": null,
@@ -48,10 +48,10 @@
     "interpretation": "Sin datos"
   },
   "iwda": {
-    "price": 131.27,
-    "ret_6m": 5.97,
-    "ret_1m": 3.56,
-    "ema200": 124.13,
+    "price": 132.06,
+    "ret_6m": 5.54,
+    "ret_1m": 6.0,
+    "ema200": 124.23,
     "above_ema200": true
   },
   "bitcoin_halving": {
