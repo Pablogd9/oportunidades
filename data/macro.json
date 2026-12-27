@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T23:52:37Z",
+  "updated": "2026-12-27T12:33:12Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -56,7 +56,7 @@
   },
   "bitcoin_halving": {
     "halving_date": "2024-04-19",
-    "months_since": 32.2,
+    "months_since": 32.3,
     "halving_score": 40,
     "description": "Halving hace 32M — fin de ciclo"
   },
