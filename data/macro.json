@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-28T18:01:20Z",
+  "updated": "2026-12-28T23:27:44Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
-    "dgs10": 5.02,
+    "dgs10": 5.04,
     "dgs2": 4.85,
-    "yield_curve_spread": 0.17,
+    "yield_curve_spread": 0.19,
     "yield_curve_inverted": false,
     "score": 45,
     "interpretation": "Tipos elevados (3.88%) — presión moderada",
@@ -24,13 +24,13 @@
     "interpretation": "Confianza consumidor muy baja (52) — recesión probable"
   },
   "vix": {
-    "value": 15.9,
+    "value": 15.4,
     "trend": "down",
     "score": 70,
-    "interpretation": "VIX 15.9 — mercado tranquilo"
+    "interpretation": "VIX 15.4 — mercado tranquilo"
   },
   "dxy": {
-    "value": 106.46,
+    "value": 106.42,
     "ret_6m": 5.2,
     "score": 25,
     "score_inverse": 75,
