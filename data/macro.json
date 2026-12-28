@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:32:09Z",
+  "updated": "2026-12-28T00:06:58Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -30,7 +30,7 @@
     "interpretation": "VIX 14.8 — complacencia (cautela)"
   },
   "dxy": {
-    "value": 106.06,
+    "value": 106.15,
     "ret_6m": 4.9,
     "score": 40,
     "score_inverse": 60,
