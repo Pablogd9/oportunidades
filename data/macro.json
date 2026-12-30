@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:34:12Z",
+  "updated": "2026-12-30T15:25:35Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -12,7 +12,7 @@
     "yield_curve_note": "Curva normal"
   },
   "credit_spread": {
-    "value": 3.52,
+    "value": 3.51,
     "trend": "down",
     "score": 75,
     "interpretation": "Spread HY normal (3.5%) — condiciones sanas — tendencia a mejorar"
@@ -24,17 +24,17 @@
     "interpretation": "Confianza consumidor muy baja (52) — recesión probable"
   },
   "vix": {
-    "value": 15.5,
+    "value": 15.4,
     "trend": "neutral",
     "score": 70,
-    "interpretation": "VIX 15.5 — mercado tranquilo"
+    "interpretation": "VIX 15.4 — mercado tranquilo"
   },
   "dxy": {
-    "value": 106.97,
-    "ret_6m": 6.1,
+    "value": 106.86,
+    "ret_6m": 6.0,
     "score": 25,
     "score_inverse": 75,
-    "interpretation": "Dólar fuerte (+6.1% 6M) — presión a emergentes"
+    "interpretation": "Dólar fuerte (+6.0% 6M) — presión a emergentes"
   },
   "inr": {
     "value": 93.68,
@@ -48,10 +48,10 @@
     "interpretation": "Sin datos"
   },
   "iwda": {
-    "price": 133.39,
-    "ret_6m": 5.57,
-    "ret_1m": 3.68,
-    "ema200": 124.64,
+    "price": 133.11,
+    "ret_6m": 5.35,
+    "ret_1m": 3.47,
+    "ema200": 124.63,
     "above_ema200": true
   },
   "bitcoin_halving": {
