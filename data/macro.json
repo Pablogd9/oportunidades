@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:25:35Z",
+  "updated": "2026-12-30T20:21:20Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -24,13 +24,13 @@
     "interpretation": "Confianza consumidor muy baja (52) — recesión probable"
   },
   "vix": {
-    "value": 15.4,
-    "trend": "neutral",
+    "value": 17.3,
+    "trend": "up",
     "score": 70,
-    "interpretation": "VIX 15.4 — mercado tranquilo"
+    "interpretation": "VIX 17.3 — mercado tranquilo"
   },
   "dxy": {
-    "value": 106.86,
+    "value": 106.95,
     "ret_6m": 6.0,
     "score": 25,
     "score_inverse": 75,
@@ -48,9 +48,9 @@
     "interpretation": "Sin datos"
   },
   "iwda": {
-    "price": 133.11,
-    "ret_6m": 5.35,
-    "ret_1m": 3.47,
+    "price": 132.57,
+    "ret_6m": 4.92,
+    "ret_1m": 3.05,
     "ema200": 124.63,
     "above_ema200": true
   },
