@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:35:54Z",
+  "updated": "2026-12-31T20:38:18Z",
   "fred_available": true,
   "interest_rates": {
     "fed_funds": 3.88,
@@ -24,17 +24,17 @@
     "interpretation": "Confianza consumidor muy baja (52) — recesión probable"
   },
   "vix": {
-    "value": 17.7,
+    "value": 17.8,
     "trend": "up",
     "score": 70,
-    "interpretation": "VIX 17.7 — mercado tranquilo"
+    "interpretation": "VIX 17.8 — mercado tranquilo"
   },
   "dxy": {
-    "value": 107.2,
-    "ret_6m": 6.3,
+    "value": 107.47,
+    "ret_6m": 6.6,
     "score": 25,
     "score_inverse": 75,
-    "interpretation": "Dólar fuerte (+6.3% 6M) — presión a emergentes"
+    "interpretation": "Dólar fuerte (+6.6% 6M) — presión a emergentes"
   },
   "inr": {
     "value": 93.58,
