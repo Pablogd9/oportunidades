@@ -1,117 +1,117 @@
 {
-  "fecha": "2026-12-02",
+  "fecha": "2027-01-01",
   "top1": {
     "sym": "IBB",
     "sector": "Biotecnologia",
-    "score_momentum": 99.6,
-    "score_entrada": 11.9,
-    "distancia_max_pct": 0.7
+    "score_momentum": 96.7,
+    "score_entrada": 41.3,
+    "distancia_max_pct": 4.9
   },
   "ranking": [
     {
       "sym": "IBB",
       "sector": "Biotecnologia",
-      "score_momentum": 99.6,
-      "score_entrada": 11.9,
-      "distancia_max_pct": 0.7
-    },
-    {
-      "sym": "VHT",
-      "sector": "Salud",
-      "score_momentum": 92.3,
-      "score_entrada": 40.1,
-      "distancia_max_pct": 4.3
-    },
-    {
-      "sym": "LIT",
-      "sector": "Litio",
-      "score_momentum": 83.0,
-      "score_entrada": 62.9,
-      "distancia_max_pct": 38.0
+      "score_momentum": 96.7,
+      "score_entrada": 41.3,
+      "distancia_max_pct": 4.9
     },
     {
       "sym": "ICLN",
       "sector": "EnergiaLimpia",
-      "score_momentum": 77.4,
-      "score_entrada": 76.0,
-      "distancia_max_pct": 35.2
+      "score_momentum": 72.7,
+      "score_entrada": 90.7,
+      "distancia_max_pct": 38.3
     },
     {
-      "sym": "COPX",
-      "sector": "Cobre",
-      "score_momentum": 54.7,
-      "score_entrada": 81.3,
-      "distancia_max_pct": 34.3
+      "sym": "VHT",
+      "sector": "Salud",
+      "score_momentum": 70.8,
+      "score_entrada": 45.8,
+      "distancia_max_pct": 5.2
     },
     {
-      "sym": "ROBO",
-      "sector": "Robotica",
-      "score_momentum": 43.1,
-      "score_entrada": 96.0,
-      "distancia_max_pct": 22.3
-    },
-    {
-      "sym": "SMH",
-      "sector": "Semiconductores",
-      "score_momentum": 31.1,
-      "score_entrada": 95.0,
-      "distancia_max_pct": 30.2
+      "sym": "LIT",
+      "sector": "Litio",
+      "score_momentum": 64.6,
+      "score_entrada": 69.8,
+      "distancia_max_pct": 39.4
     },
     {
       "sym": "PHO",
       "sector": "Agua",
-      "score_momentum": 25.1,
-      "score_entrada": 14.3,
-      "distancia_max_pct": 0.5
+      "score_momentum": 35.4,
+      "score_entrada": 76.4,
+      "distancia_max_pct": 5.8
     },
     {
-      "sym": "PAVE",
-      "sector": "Infraestructura2",
-      "score_momentum": 16.1,
-      "score_entrada": 82.3,
-      "distancia_max_pct": 10.3
+      "sym": "ROBO",
+      "sector": "Robotica",
+      "score_momentum": 31.3,
+      "score_entrada": 95.6,
+      "distancia_max_pct": 22.2
     },
     {
       "sym": "CIBR",
       "sector": "Ciberseguridad",
-      "score_momentum": 10.1,
-      "score_entrada": 65.9,
-      "distancia_max_pct": 7.9
+      "score_momentum": 29.4,
+      "score_entrada": 20.2,
+      "distancia_max_pct": 1.2
     },
     {
-      "sym": "GRID",
-      "sector": "Infraestructura",
-      "score_momentum": 4.3,
-      "score_entrada": 99.4,
-      "distancia_max_pct": 19.3
+      "sym": "COPX",
+      "sector": "Cobre",
+      "score_momentum": 26.3,
+      "score_entrada": 81.9,
+      "distancia_max_pct": 34.7
     },
     {
-      "sym": "IHI",
-      "sector": "Salud2",
-      "score_momentum": 2.7,
-      "score_entrada": 93.1,
-      "distancia_max_pct": 12.2
+      "sym": "SMH",
+      "sector": "Semiconductores",
+      "score_momentum": 24.4,
+      "score_entrada": 97.8,
+      "distancia_max_pct": 35.6
     },
     {
       "sym": "INDA",
       "sector": "India",
-      "score_momentum": 1.0,
-      "score_entrada": 38.5,
-      "distancia_max_pct": 3.2
+      "score_momentum": 18.8,
+      "score_entrada": 51.6,
+      "distancia_max_pct": 6.4
+    },
+    {
+      "sym": "PAVE",
+      "sector": "Infraestructura2",
+      "score_momentum": 14.9,
+      "score_entrada": 88.9,
+      "distancia_max_pct": 14.2
+    },
+    {
+      "sym": "GRID",
+      "sector": "Infraestructura",
+      "score_momentum": 6.4,
+      "score_entrada": 99.4,
+      "distancia_max_pct": 21.0
+    },
+    {
+      "sym": "IGV",
+      "sector": "Software",
+      "score_momentum": 0.4,
+      "score_entrada": 55.2,
+      "distancia_max_pct": 7.1
     },
     {
       "sym": "ITA",
       "sector": "Defensa",
       "score_momentum": 0.0,
       "score_entrada": 100.0,
-      "distancia_max_pct": 71.5
+      "distancia_max_pct": 71.0
     },
     {
-      "sym": "IGV",
-      "sector": "Software",
+      "sym": "IHI",
+      "sector": "Salud2",
       "score_momentum": 0.0,
-      "score_entrada": 76.8,
-      "distancia_max_pct": 11.4
+      "score_entrada": 94.8,
+      "distancia_max_pct": 11.8
     }
   ],
   "n_empatados": 1
